@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+    <div class="main">
+    <header class="head">
+        <h1>We Value Your Feedback!</h1><br>
+        <p>Your opinion helps us improve our website.</p><br>
+    </header>
+    <form class="form">
+        <div class="form-group">
+        <label for="Full Name">Full Name:</label>
+        <input type="text" Name="Name" id="Name" placeholder="Enter your Name"><br><br>
+        <label for="email Address">Email Address:</label>
+        <input type="email" Name="email" id="email" placeholder="Enter Your email"></div><br><br>
+
+        <label for="How was your experiences?">How was your experiences?</label><br>
+     <select id="Rating" name="Rating" required>
+        <option value="">Select Your rating</option>
+        <option value="excellent">Excellent</option>
+        <option value="Good">Good</option>
+        <option value="Average">Average</option>
+        <option value="Need Improvement">Need Improvement</option>
+     </select>
+     <br><br>
+
+     <label for="Comments">Comments:</label><br>
+     <textarea id="Comments" Name="Comments" rows="6" cols="20" placeholder="Enter your thoughts here.."></textarea><br><br>
+     <button type="Submit">Submit Feedback</button><br><br>
+     <p>Thank you for taking the time to share your feedback!</p>
+
+
+    </form>
+</div>
+<footer>©Gaisin2026</footer>
+</body>
+</html>
